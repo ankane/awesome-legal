@@ -100,3 +100,4 @@ Resources with a large range of documents.
 - [Cooley - Document Generators](https://www.cooleygo.com/documents/index-document-generators/)
 - [UPenn - ELC Startup Kit](https://www.law.upenn.edu/clinic/entrepreneurship/startupkit/)
 - [Common Paper](https://commonpaper.com/standards/)
+- [Bills of Sale](https://bills-of-sale.net/) - Free customizable bill of sale templates for vehicles, boats, equipment, and personal property.
