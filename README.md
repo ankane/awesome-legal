@@ -91,6 +91,7 @@ One-way
 
 - [Five Minute Law](https://fiveminutelaw.com/2018/06/04/the-plain-language-nda/) :tada:
 - [Cooley](https://www.cooleygo.com/documents/form-non-disclosure-agreement-one-way/)
+- [Contract Maker](https://z-ax.com/contractmaker/nda-template/) - fill-in form that runs in the browser :tada:
 
 ## Libraries
 
