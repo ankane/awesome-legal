@@ -100,4 +100,4 @@ Resources with a large range of documents.
 - [Cooley - Document Generators](https://www.cooleygo.com/documents/index-document-generators/)
 - [UPenn - ELC Startup Kit](https://www.law.upenn.edu/clinic/entrepreneurship/startupkit/)
 - [Common Paper](https://commonpaper.com/standards/)
-- [Orbid Legal - Cross-Border Legal Playbooks](https://github.com/lui8998/cross-border-legal-playbooks) (20 bilingual EN/ZH B2B contract starter templates and 8-country statutory checklists, MIT)
+- [Orbid Legal - Cross-Border Legal Playbooks](https://github.com/orbidlegal/cross-border-legal-playbooks) (20 bilingual EN/ZH B2B contract starter templates and 8-country statutory checklists, MIT)
