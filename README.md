@@ -28,6 +28,7 @@ Terms of service, privacy policy, and more
 - [Creative Commons](https://creativecommons.org/policies/)
 - [Medium](https://github.com/Medium/medium-policy)
 - [Common Paper](https://commonpaper.com/standards/terms-of-service/)
+- [IPtorch Patent Search](https://iptorch.com/free-patent-search-connector) - Free full-text mechanical patent prior-art search across 7.2M US grants (1976+) and EP publications (Dec 1978+) via remote MCP (`https://iptorch.com/mcp/open`), [npm](https://www.npmjs.com/package/iptorch-mcp), [PyPI](https://pypi.org/project/iptorch-mcp/), and [Claude Directory](https://claude.ai/directory/connectors/iptorch-patent-search), with verbatim quotes and claim charts.
 
 ## Customer Agreements
 
